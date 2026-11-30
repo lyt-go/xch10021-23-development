@@ -16,6 +16,9 @@ from app.services.pollution_source import PollutionSourceService
 from app.services.habitat_map import HabitatMapService
 from app.services.equipment_deploy import EquipmentDeployService
 from app.services.data_calibration import DataCalibrationService
+from app.services.calibration_coefficient import CalibrationCoefficientService
+from app.services.sample_upload import SampleUploadService
+from app.services.recalibration_task import RecalibrationTaskService
 from app.services.research_voyage import ResearchVoyageService
 from app.services.model_simulation import ModelSimulationService
 from app.services.assessment_report import AssessmentReportService
@@ -36,6 +39,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "habitat_map": HabitatMapService(),
     "equipment_deploy": EquipmentDeployService(),
     "data_calibration": DataCalibrationService(),
+    "calibration_coefficient": CalibrationCoefficientService(),
+    "sample_upload": SampleUploadService(),
+    "recalibration_task": RecalibrationTaskService(),
     "research_voyage": ResearchVoyageService(),
     "model_simulation": ModelSimulationService(),
     "assessment_report": AssessmentReportService(),
